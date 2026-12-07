@@ -40,7 +40,7 @@ Banks serve customers with diverse financial behaviors, transaction patterns, an
 
 ### Dashboard Overview
 
-<img width="1467" height="806" alt="bank customer segment analysis" src="https://github.com/user-attachments/assets/2ce93183-d90f-4182-b34a-62f41c092a51" />
+<img width="1427" height="815" alt="bank customer segment analysis 1" src="https://github.com/user-attachments/assets/d92f25bf-405c-4adb-84a0-dda6a0114987" />
 
 The dashboard includes:
 
